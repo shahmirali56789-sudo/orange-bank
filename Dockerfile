@@ -1,4 +1,4 @@
-FROM php:8.2-cli
+FROM php:8.3-apache
 WORKDIR /app
 RUN apt-get update && apt-get install -y git unzip libsqlite3-dev libzip-dev && docker-php-ext-install pdo_sqlite zip
 COPY . .
